@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460.8" height="801" viewBox="0 0 1460.8 801">
+<title>Codex Changes — DEMO</title>
+<desc>Synthetic terminal capture of Codex Changes. All data is synthetic.</desc>
+<rect width="1460.8" height="801" rx="10" fill="#171a1d"/>
+<g fill="#647178"><circle cx="22" cy="20" r="4"/><circle cx="38" cy="20" r="4"/><circle cx="54" cy="20" r="4"/></g>
+<text x="78" y="25" fill="#9ba5ac" font-family="Menlo, DejaVu Sans Mono, monospace" font-size="13">Codex Changes — DEMO</text>
+<g font-family="Menlo, DejaVu Sans Mono, Noto Sans Mono CJK SC, monospace" font-size="16">
+<text x="29.6" y="51" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="124.8" lengthAdjust="spacingAndGlyphs">CODEX CHANGES</text>
+<text x="173.6" y="51" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="144" lengthAdjust="spacingAndGlyphs">DEMO · 合成数据</text>
+<text x="29.6" y="74" fill="#e5e9eb" font-weight="700" opacity="1" xml:space="preserve" textLength="384" lengthAdjust="spacingAndGlyphs">/demo/diagram › 图表排版与导出设置 › src</text>
+<text x="20" y="97" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="1420.8" lengthAdjust="spacingAndGlyphs">────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="20" y="120" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="76.8" lengthAdjust="spacingAndGlyphs">  会话 1</text>
+<text x="346.4" y="120" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="356" y="120" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="76.8" lengthAdjust="spacingAndGlyphs">▸ 目录 3</text>
+<text x="519.2" y="120" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="528.8" y="120" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="115.2" lengthAdjust="spacingAndGlyphs">  改动文件 1</text>
+<text x="346.4" y="143" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="519.2" y="143" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="20" y="166" fill="#e5e9eb" font-weight="700" opacity="1" xml:space="preserve" textLength="211.2" lengthAdjust="spacingAndGlyphs">› 图表排版与导出设置  </text>
+<text x="231.2" y="166" fill="#9ba5ac" font-weight="700" opacity="1" xml:space="preserve" textLength="105.6" lengthAdjust="spacingAndGlyphs">11-04 08:30</text>
+<text x="346.4" y="166" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="356" y="166" fill="#e5e9eb" font-weight="400" opacity="1" xml:space="preserve" textLength="96" lengthAdjust="spacingAndGlyphs">  docs    </text>
+<text x="452" y="166" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="57.6" lengthAdjust="spacingAndGlyphs">1 文件</text>
+<text x="519.2" y="166" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="528.8" y="166" fill="#e5e9eb" font-weight="700" opacity="1" xml:space="preserve" textLength="105.6" lengthAdjust="spacingAndGlyphs">› export.ts</text>
+<text x="1325.6" y="166" fill="#9ba5ac" font-weight="700" opacity="1" xml:space="preserve" textLength="57.6" lengthAdjust="spacingAndGlyphs">1 次  </text>
+<text x="1383.2" y="166" fill="#72ce88" font-weight="700" opacity="1" xml:space="preserve" textLength="19.2" lengthAdjust="spacingAndGlyphs">+4</text>
+<text x="1412" y="166" fill="#e88383" font-weight="400" opacity="1" xml:space="preserve" textLength="19.2" lengthAdjust="spacingAndGlyphs">−3</text>
+<text x="346.4" y="189" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="356" y="189" fill="#e5e9eb" font-weight="400" opacity="1" xml:space="preserve" textLength="96" lengthAdjust="spacingAndGlyphs">  export  </text>
+<text x="452" y="189" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="57.6" lengthAdjust="spacingAndGlyphs">1 文件</text>
+<text x="519.2" y="189" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="346.4" y="212" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="356" y="195" width="96" height="23" fill="#293c3c"/>
+<text x="356" y="212" fill="#e5e9eb" font-weight="700" opacity="1" xml:space="preserve" textLength="96" lengthAdjust="spacingAndGlyphs">› src     </text>
+<rect x="452" y="195" width="57.6" height="23" fill="#293c3c"/>
+<text x="452" y="212" fill="#9ba5ac" font-weight="700" opacity="1" xml:space="preserve" textLength="57.6" lengthAdjust="spacingAndGlyphs">1 文件</text>
+<text x="519.2" y="212" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="346.4" y="235" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="519.2" y="235" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="346.4" y="258" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="519.2" y="258" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="346.4" y="281" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="519.2" y="281" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="346.4" y="304" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="519.2" y="304" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="346.4" y="327" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="519.2" y="327" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="346.4" y="350" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="519.2" y="350" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="346.4" y="373" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="519.2" y="373" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="346.4" y="396" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="519.2" y="396" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="346.4" y="419" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="519.2" y="419" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="346.4" y="442" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="519.2" y="442" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="346.4" y="465" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="519.2" y="465" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="346.4" y="488" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="519.2" y="488" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="346.4" y="511" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="519.2" y="511" fill="#414950" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="29.6" y="540" width="19.2" height="23" fill="#242a30"/>
+<text x="29.6" y="557" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="19.2" lengthAdjust="spacingAndGlyphs">┌─</text>
+<rect x="48.8" y="540" width="124.8" height="23" fill="#242a30"/>
+<text x="48.8" y="557" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="124.8" lengthAdjust="spacingAndGlyphs"> 排序 · 目录 </text>
+<rect x="173.6" y="540" width="1257.6" height="23" fill="#242a30"/>
+<text x="173.6" y="557" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="1257.6" lengthAdjust="spacingAndGlyphs">──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐</text>
+<rect x="29.6" y="563" width="9.6" height="23" fill="#242a30"/>
+<text x="29.6" y="580" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="39.2" y="563" width="1382.4" height="23" fill="#242a30"/>
+<rect x="1421.6" y="563" width="9.6" height="23" fill="#242a30"/>
+<text x="1421.6" y="580" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="29.6" y="586" width="9.6" height="23" fill="#242a30"/>
+<text x="29.6" y="603" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="39.2" y="586" width="19.2" height="23" fill="#242a30"/>
+<rect x="58.4" y="586" width="28.8" height="23" fill="#293c3c"/>
+<text x="58.4" y="603" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs">› d</text>
+<rect x="87.2" y="586" width="28.8" height="23" fill="#293c3c"/>
+<text x="87.2" y="603" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs"> → </text>
+<rect x="116" y="586" width="76.8" height="23" fill="#293c3c"/>
+<text x="116" y="603" fill="#e5e9eb" font-weight="700" opacity="1" xml:space="preserve" textLength="76.8" lengthAdjust="spacingAndGlyphs">默认顺序</text>
+<rect x="192.8" y="586" width="288" height="23" fill="#293c3c"/>
+<rect x="480.8" y="586" width="38.4" height="23" fill="#242a30"/>
+<rect x="519.2" y="586" width="28.8" height="23" fill="#242a30"/>
+<text x="519.2" y="603" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs">  a</text>
+<rect x="548" y="586" width="28.8" height="23" fill="#242a30"/>
+<text x="548" y="603" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs"> → </text>
+<rect x="576.8" y="586" width="57.6" height="23" fill="#242a30"/>
+<text x="576.8" y="603" fill="#e6c384" font-weight="400" opacity="1" xml:space="preserve" textLength="57.6" lengthAdjust="spacingAndGlyphs">名称 ↑</text>
+<rect x="634.4" y="586" width="345.6" height="23" fill="#242a30"/>
+<rect x="980" y="586" width="28.8" height="23" fill="#242a30"/>
+<text x="980" y="603" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs">  A</text>
+<rect x="1008.8" y="586" width="28.8" height="23" fill="#242a30"/>
+<text x="1008.8" y="603" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs"> → </text>
+<rect x="1037.6" y="586" width="57.6" height="23" fill="#242a30"/>
+<text x="1037.6" y="603" fill="#e6c384" font-weight="400" opacity="1" xml:space="preserve" textLength="57.6" lengthAdjust="spacingAndGlyphs">名称 ↓</text>
+<rect x="1095.2" y="586" width="326.4" height="23" fill="#242a30"/>
+<rect x="1421.6" y="586" width="9.6" height="23" fill="#242a30"/>
+<text x="1421.6" y="603" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="29.6" y="609" width="9.6" height="23" fill="#242a30"/>
+<text x="29.6" y="626" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="39.2" y="609" width="19.2" height="23" fill="#242a30"/>
+<rect x="58.4" y="609" width="28.8" height="23" fill="#242a30"/>
+<text x="58.4" y="626" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs">  n</text>
+<rect x="87.2" y="609" width="28.8" height="23" fill="#242a30"/>
+<text x="87.2" y="626" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs"> → </text>
+<rect x="116" y="609" width="96" height="23" fill="#242a30"/>
+<text x="116" y="626" fill="#e6c384" font-weight="400" opacity="1" xml:space="preserve" textLength="96" lengthAdjust="spacingAndGlyphs">自然名称 ↑</text>
+<rect x="212" y="609" width="307.2" height="23" fill="#242a30"/>
+<rect x="519.2" y="609" width="28.8" height="23" fill="#242a30"/>
+<text x="519.2" y="626" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs">  N</text>
+<rect x="548" y="609" width="28.8" height="23" fill="#242a30"/>
+<text x="548" y="626" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs"> → </text>
+<rect x="576.8" y="609" width="96" height="23" fill="#242a30"/>
+<text x="576.8" y="626" fill="#e6c384" font-weight="400" opacity="1" xml:space="preserve" textLength="96" lengthAdjust="spacingAndGlyphs">自然名称 ↓</text>
+<rect x="672.8" y="609" width="307.2" height="23" fill="#242a30"/>
+<rect x="980" y="609" width="28.8" height="23" fill="#242a30"/>
+<text x="980" y="626" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs">  m</text>
+<rect x="1008.8" y="609" width="28.8" height="23" fill="#242a30"/>
+<text x="1008.8" y="626" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs"> → </text>
+<rect x="1037.6" y="609" width="96" height="23" fill="#242a30"/>
+<text x="1037.6" y="626" fill="#e6c384" font-weight="400" opacity="1" xml:space="preserve" textLength="96" lengthAdjust="spacingAndGlyphs">修改时间 ↑</text>
+<rect x="1133.6" y="609" width="288" height="23" fill="#242a30"/>
+<rect x="1421.6" y="609" width="9.6" height="23" fill="#242a30"/>
+<text x="1421.6" y="626" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="29.6" y="632" width="9.6" height="23" fill="#242a30"/>
+<text x="29.6" y="649" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="39.2" y="632" width="19.2" height="23" fill="#242a30"/>
+<rect x="58.4" y="632" width="28.8" height="23" fill="#242a30"/>
+<text x="58.4" y="649" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs">  M</text>
+<rect x="87.2" y="632" width="28.8" height="23" fill="#242a30"/>
+<text x="87.2" y="649" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs"> → </text>
+<rect x="116" y="632" width="96" height="23" fill="#242a30"/>
+<text x="116" y="649" fill="#e6c384" font-weight="400" opacity="1" xml:space="preserve" textLength="96" lengthAdjust="spacingAndGlyphs">修改时间 ↓</text>
+<rect x="212" y="632" width="307.2" height="23" fill="#242a30"/>
+<rect x="519.2" y="632" width="28.8" height="23" fill="#242a30"/>
+<text x="519.2" y="649" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs">  b</text>
+<rect x="548" y="632" width="28.8" height="23" fill="#242a30"/>
+<text x="548" y="649" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs"> → </text>
+<rect x="576.8" y="632" width="134.4" height="23" fill="#242a30"/>
+<text x="576.8" y="649" fill="#e6c384" font-weight="400" opacity="1" xml:space="preserve" textLength="134.4" lengthAdjust="spacingAndGlyphs">首次修改时间 ↑</text>
+<rect x="711.2" y="632" width="268.8" height="23" fill="#242a30"/>
+<rect x="980" y="632" width="28.8" height="23" fill="#242a30"/>
+<text x="980" y="649" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs">  B</text>
+<rect x="1008.8" y="632" width="28.8" height="23" fill="#242a30"/>
+<text x="1008.8" y="649" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs"> → </text>
+<rect x="1037.6" y="632" width="134.4" height="23" fill="#242a30"/>
+<text x="1037.6" y="649" fill="#e6c384" font-weight="400" opacity="1" xml:space="preserve" textLength="134.4" lengthAdjust="spacingAndGlyphs">首次修改时间 ↓</text>
+<rect x="1172" y="632" width="249.6" height="23" fill="#242a30"/>
+<rect x="1421.6" y="632" width="9.6" height="23" fill="#242a30"/>
+<text x="1421.6" y="649" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="29.6" y="655" width="9.6" height="23" fill="#242a30"/>
+<text x="29.6" y="672" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="39.2" y="655" width="19.2" height="23" fill="#242a30"/>
+<rect x="58.4" y="655" width="28.8" height="23" fill="#242a30"/>
+<text x="58.4" y="672" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs">  c</text>
+<rect x="87.2" y="655" width="28.8" height="23" fill="#242a30"/>
+<text x="87.2" y="672" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs"> → </text>
+<rect x="116" y="655" width="76.8" height="23" fill="#242a30"/>
+<text x="116" y="672" fill="#e6c384" font-weight="400" opacity="1" xml:space="preserve" textLength="76.8" lengthAdjust="spacingAndGlyphs">文件数 ↑</text>
+<rect x="192.8" y="655" width="326.4" height="23" fill="#242a30"/>
+<rect x="519.2" y="655" width="28.8" height="23" fill="#242a30"/>
+<text x="519.2" y="672" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs">  C</text>
+<rect x="548" y="655" width="28.8" height="23" fill="#242a30"/>
+<text x="548" y="672" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs"> → </text>
+<rect x="576.8" y="655" width="76.8" height="23" fill="#242a30"/>
+<text x="576.8" y="672" fill="#e6c384" font-weight="400" opacity="1" xml:space="preserve" textLength="76.8" lengthAdjust="spacingAndGlyphs">文件数 ↓</text>
+<rect x="653.6" y="655" width="326.4" height="23" fill="#242a30"/>
+<rect x="980" y="655" width="28.8" height="23" fill="#242a30"/>
+<text x="980" y="672" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs">  s</text>
+<rect x="1008.8" y="655" width="28.8" height="23" fill="#242a30"/>
+<text x="1008.8" y="672" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs"> → </text>
+<rect x="1037.6" y="655" width="96" height="23" fill="#242a30"/>
+<text x="1037.6" y="672" fill="#e6c384" font-weight="400" opacity="1" xml:space="preserve" textLength="96" lengthAdjust="spacingAndGlyphs">变更行数 ↑</text>
+<rect x="1133.6" y="655" width="288" height="23" fill="#242a30"/>
+<rect x="1421.6" y="655" width="9.6" height="23" fill="#242a30"/>
+<text x="1421.6" y="672" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="29.6" y="678" width="9.6" height="23" fill="#242a30"/>
+<text x="29.6" y="695" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="39.2" y="678" width="19.2" height="23" fill="#242a30"/>
+<rect x="58.4" y="678" width="28.8" height="23" fill="#242a30"/>
+<text x="58.4" y="695" fill="#84cfc2" font-weight="700" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs">  S</text>
+<rect x="87.2" y="678" width="28.8" height="23" fill="#242a30"/>
+<text x="87.2" y="695" fill="#9ba5ac" font-weight="400" opacity="1" xml:space="preserve" textLength="28.8" lengthAdjust="spacingAndGlyphs"> → </text>
+<rect x="116" y="678" width="96" height="23" fill="#242a30"/>
+<text x="116" y="695" fill="#e6c384" font-weight="400" opacity="1" xml:space="preserve" textLength="96" lengthAdjust="spacingAndGlyphs">变更行数 ↓</text>
+<rect x="212" y="678" width="1209.6" height="23" fill="#242a30"/>
+<rect x="1421.6" y="678" width="9.6" height="23" fill="#242a30"/>
+<text x="1421.6" y="695" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="29.6" y="701" width="9.6" height="23" fill="#242a30"/>
+<text x="29.6" y="718" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="39.2" y="701" width="1382.4" height="23" fill="#242a30"/>
+<rect x="1421.6" y="701" width="9.6" height="23" fill="#242a30"/>
+<text x="1421.6" y="718" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="9.6" lengthAdjust="spacingAndGlyphs">│</text>
+<rect x="29.6" y="724" width="1401.6" height="23" fill="#242a30"/>
+<text x="29.6" y="741" fill="#84cfc2" font-weight="400" opacity="1" xml:space="preserve" textLength="1401.6" lengthAdjust="spacingAndGlyphs">└─ 小写↑ 大写↓ · Esc 取消 ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘</text>
+</g>
+</svg>

@@ -11,7 +11,15 @@
 
 在非 Git 目录、主目录或多子会话中使用 Codex 后，想要核对到底改过哪些文件，通常只能一轮轮翻聊天记录。`codex-changes` 通过 Codex 官方只读 `app-server` 协议读取会话及子会话修改记录，整理成类似 Yazi 的分层米勒列文件浏览器，并提供语法着色与词级高亮 diff。
 
-![Codex Changes 终端界面，使用合成演示数据](docs/preview.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/diff-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="docs/media/diff-light.svg" />
+  <img alt="Codex Changes 终端界面与词级语法高亮 diff（合成演示数据）" src="docs/media/diff-light.svg" width="100%" />
+</picture>
+
+## 交互演示
+
+![Codex Changes 交互操作演示（合成数据）](docs/media/demo.gif)
 
 ## 快速开始
 
@@ -63,6 +71,34 @@ codex-changes
 - **清晰易读的终端 diff**：整行红绿浅底色、变化词语深色高亮、新增与上下文语法着色、中文与组合字符安全换行，随时切换单栏 / 并排（`v`）与单块 / 完整连续时间线（`c`）。
 - **严格只读协议**：仅通过白名单调用 `codex app-server` 的只读接口（`initialize`、`thread/list`、`thread/read`、`thread/turns/list`），不读取私有 SQLite/JSONL、不调用模型、不执行历史命令，并拒绝未预期服务端请求。
 - **支持无界面检查**：提供 `codex-changes check --thread <id> [--file <path>]` 输出 JSON 统计与告警，便于脚本校验。
+
+## 界面预览
+
+以下截图均自动跟随 GitHub 明暗主题切换，且全部由 `--demo` 合成数据生成。
+
+**多项目与米勒列导航（支持非 Git 目录与子会话汇总）**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/miller-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="docs/media/miller-light.svg" />
+  <img alt="多项目与目录米勒列导航及子会话汇总" src="docs/media/miller-light.svg" width="100%" />
+</picture>
+
+**跨轮次连续文件时间线与并排 Diff（`c` + `v`）**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/timeline-split-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="docs/media/timeline-split-light.svg" />
+  <img alt="连续多轮时间线与并排差异视图" src="docs/media/timeline-split-light.svg" width="100%" />
+</picture>
+
+**各层级独立排序与行信息底部浮层（`,` / `m`）**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/menu-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="docs/media/menu-light.svg" />
+  <img alt="层级排序浮层菜单" src="docs/media/menu-light.svg" width="100%" />
+</picture>
 
 ## 常用按键
 

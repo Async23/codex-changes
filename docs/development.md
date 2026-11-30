@@ -75,7 +75,13 @@ go test ./internal/tui -run 'TestPreviewContentDoesNotResizeBrowsingColumns' -co
 
 分析缓存只属于当前选中的文件，内容或文件路径变化时失效；调整宽度、主题和显示模式不需要重新分析。超过 256 KiB 的单个 hunk 跳过语法解析；过长或耗时的词语比较退回整行背景。所有回退都保留完整正文。历史没有包含的语法上下文不从当前磁盘补取。
 
-更新浅色预览时，在独立终端运行图表演示，切到浅色，然后捕获（`-N` 保留行尾带底色的空格）：
+更新全部双主题 SVG 截图、演示 GIF 与本地 MP4 视频（全程在隔离后台 tmux 中使用 `--demo` 合成数据生成，依赖 `tmux`、`rsvg-convert`、`ffmpeg`、`magick`）：
+
+```bash
+make media
+```
+
+单独更新浅色主预览时，也可以在独立终端运行图表演示，切到浅色，然后捕获（`-N` 保留行尾带底色的空格）：
 
 ```bash
 codex-changes --demo --thread demo-diff --file overview.svg

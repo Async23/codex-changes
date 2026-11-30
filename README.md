@@ -11,7 +11,15 @@ A file-first terminal UI for browsing OpenAI Codex edit history — **no Git req
 
 When you run Codex in non-Git folders, launch a session from `$HOME`, or let sub-agents edit files across dozens of turns, checking what actually changed means scrolling back through transcripts. `codex-changes` reads Codex's official read-only `app-server` protocol and turns session history (including sub-agents) into a Yazi-style Miller-column browser with syntax-highlighted, word-level diffs.
 
-![Codex Changes terminal UI using synthetic demo data](docs/preview.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/diff-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="docs/media/diff-light.svg" />
+  <img alt="Codex Changes terminal UI with syntax-highlighted, word-level diff (synthetic demo data)" src="docs/media/diff-light.svg" width="100%" />
+</picture>
+
+## Walkthrough Demo
+
+![Interactive walkthrough of Codex Changes using synthetic demo data](docs/media/demo.gif)
 
 ## Quick Start
 
@@ -63,6 +71,34 @@ Starting inside a project directory opens that project's session list directly; 
 - **Readable terminal diffs**: full-width red/green line backgrounds, word-level emphasis on paired changes, syntax highlighting on added/context lines, CJK & grapheme-safe wrapping, and instant toggle between single-column, side-by-side (`v`), and continuous file timeline (`c`).
 - **Strict read-only protocol**: communicates exclusively through allowlisted `codex app-server` read methods (`initialize`, `thread/list`, `thread/read`, `thread/turns/list`). Never reads private SQLite/JSONL internals, never invokes models, never executes commands, and rejects unexpected server requests.
 - **Scriptable headless check**: run `codex-changes check --thread <id> [--file <path>]` to inspect file counts, edit counts, and warnings as JSON.
+
+## Screenshots
+
+All screenshots automatically adapt to GitHub's light and dark themes and are rendered strictly from `--demo` synthetic data.
+
+**Multi-project & Miller-column browser (non-Git directories + sub-agent edits)**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/miller-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="docs/media/miller-light.svg" />
+  <img alt="Multi-project and directory Miller columns with sub-agent summary" src="docs/media/miller-light.svg" width="100%" />
+</picture>
+
+**Continuous multi-turn file timeline & side-by-side diff (`c` + `v`)**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/timeline-split-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="docs/media/timeline-split-light.svg" />
+  <img alt="Continuous multi-turn timeline in side-by-side diff mode" src="docs/media/timeline-split-light.svg" width="100%" />
+</picture>
+
+**Per-level sorting & line-metadata overlay menus (`,` / `m`)**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/menu-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="docs/media/menu-light.svg" />
+  <img alt="Per-level sort overlay menu" src="docs/media/menu-light.svg" width="100%" />
+</picture>
 
 ## Keybindings
 

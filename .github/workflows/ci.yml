@@ -23,6 +23,7 @@ jobs:
           cache: true
       - run: make check
       - run: sh -n install.sh scripts/build-release.sh
+      - run: python3 -m py_compile scripts/render-preview.py scripts/generate-media.py
       - run: make build
       - run: ./dist/codex-changes check --demo --file 读出时间.md
       - name: Cross-compile without CGO
