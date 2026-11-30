@@ -1,0 +1,67 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing Git tag to build and attach artifacts to (e.g. v0.3.0)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Resolve release tag
+        id: meta
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "tag=${{ inputs.tag }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "tag=${GITHUB_REF_NAME}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ steps.meta.outputs.tag }}
+
+      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        with:
+          go-version-file: go.mod
+          cache: true
+
+      - name: Verify code and shell scripts
+        run: |
+          make check
+          sh -n install.sh scripts/build-release.sh
+
+      - name: Build cross-platform release archives
+        run: ./scripts/build-release.sh "${{ steps.meta.outputs.tag }}" dist/release
+
+      - name: Smoke-test install.sh against built artifacts
+        run: |
+          test_bin="$(mktemp -d)"
+          CODEX_CHANGES_DOWNLOAD_BASE_URL="file://${PWD}/dist/release" \
+            INSTALL_DIR="$test_bin" \
+            sh ./install.sh
+          "${test_bin}/codex-changes" --version
+          "${test_bin}/codex-changes" check --demo --file 读出时间.md
+
+      - name: Publish GitHub Release assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.meta.outputs.tag }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/release/*.tar.gz dist/release/checksums.txt --clobber
+          else
+            gh release create "$TAG" dist/release/*.tar.gz dist/release/checksums.txt \
+              --title "$TAG" \
+              --generate-notes
+          fi

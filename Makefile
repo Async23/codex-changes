@@ -2,7 +2,7 @@ VERSION ?= dev
 INSTALL_DIR ?= $(HOME)/.local/bin
 BUILD_FLAGS = -trimpath -ldflags "-s -w -X main.version=$(VERSION)"
 
-.PHONY: build check test demo install
+.PHONY: build check test demo install release-artifacts
 
 build:
 	go build $(BUILD_FLAGS) -o dist/codex-changes ./cmd/codex-changes
@@ -22,3 +22,6 @@ demo: build
 install:
 	mkdir -p "$(INSTALL_DIR)"
 	go build $(BUILD_FLAGS) -o "$(INSTALL_DIR)/codex-changes" ./cmd/codex-changes
+
+release-artifacts:
+	./scripts/build-release.sh "$(VERSION)" dist/release

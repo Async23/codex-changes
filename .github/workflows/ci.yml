@@ -22,6 +22,7 @@ jobs:
           go-version-file: go.mod
           cache: true
       - run: make check
+      - run: sh -n install.sh scripts/build-release.sh
       - run: make build
       - run: ./dist/codex-changes check --demo --file 读出时间.md
       - name: Cross-compile without CGO

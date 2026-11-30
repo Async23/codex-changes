@@ -1,50 +1,94 @@
 # Codex Changes
 
-在终端里按文件查看 Codex 会话的修改记录。支持非 Git 目录，包括从主目录启动的会话。
+[![CI](https://github.com/Async23/codex-changes/actions/workflows/ci.yml/badge.svg?style=flat-square)](https://github.com/Async23/codex-changes/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Async23/codex-changes?style=flat-square)](https://github.com/Async23/codex-changes/releases/latest)
+[![Go](https://img.shields.io/badge/Go-1.25%2B-00ADD8?style=flat-square&logo=go&logoColor=white)](go.mod)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-按项目、会话、目录、文件、修改记录和差异块逐层浏览。选中差异块后查看对应 diff；也可以切回文件的完整修改时间线。文件列表汇总整个会话及其子会话中执行成功的修改，不需要逐轮翻聊天记录。
+**English** · [简体中文](README.zh-CN.md)
 
-差异采用整行红绿底色、变化词语高亮和代码语法配色，支持单栏、并排与自动换行。
+A file-first terminal UI for browsing OpenAI Codex edit history — **no Git required**.
 
-![Codex Changes 终端界面，使用合成演示数据](docs/preview.svg)
+When you run Codex in non-Git folders, launch a session from `$HOME`, or let sub-agents edit files across dozens of turns, checking what actually changed means scrolling back through transcripts. `codex-changes` reads Codex's official read-only `app-server` protocol and turns session history (including sub-agents) into a Yazi-style Miller-column browser with syntax-highlighted, word-level diffs.
 
-## 安装与启动
+![Codex Changes terminal UI using synthetic demo data](docs/preview.svg)
 
-需要 Go 1.25 或更新版本，以及支持 `app-server` 的 [Codex CLI](https://github.com/openai/codex)。
+## Quick Start
+
+### Install prebuilt binary (macOS / Linux, no Go required)
+
+Downloads the release tarball for your OS/arch (`darwin`/`linux`, `arm64`/`amd64`), verifies its SHA-256 checksum against `checksums.txt`, and installs to `~/.local/bin/codex-changes`:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Async23/codex-changes/main/install.sh | sh
+```
+
+Pin a version or custom directory:
+
+```bash
+VERSION=v0.3.0 INSTALL_DIR=/usr/local/bin \
+  curl -fsSL https://raw.githubusercontent.com/Async23/codex-changes/main/install.sh | sh
+```
+
+### Or install with Go (1.25+)
 
 ```bash
 go install github.com/Async23/codex-changes/cmd/codex-changes@latest
-codex-changes
 ```
 
-如果命令不在 `PATH`，可直接运行 `$(go env GOPATH)/bin/codex-changes`。
+Prebuilt archives are also attached to every [GitHub Release](https://github.com/Async23/codex-changes/releases/latest).
 
-无需 Codex 或真实历史即可试用界面：
+### Try it immediately (no Codex required)
 
 ```bash
 codex-changes --demo
+# Inspect the SVG / TypeScript / JSON syntax & word-diff demo:
+codex-changes --demo --thread demo-diff --file overview.svg
 ```
 
-普通启动会根据当前目录选择上下文：在已有历史的项目或其子目录中，直接进入该项目的会话列表；没有关联历史时显示全部项目。上次选择只用于当前项目内的定位，不再自动打开旧 diff。`--thread` 和 `--file` 始终优先，可直接打开指定内容。
+### Run against your local Codex history
 
-## 使用
+Requires a [Codex CLI](https://github.com/openai/codex) binary supporting `app-server`:
 
-- 按“项目 → 会话 → 目录 → 文件 → 修改记录 → 差异块”逐层展开，同屏最多三栏。
-- 与 Yazi 一致：`h` / `l` 返回和进入，`j` / `k` 选择，`J` / `K` 滚动右侧预览；方向键同效。
-- 按 `/` 筛选当前高亮栏；搜索时字母键输入文字，Esc 清除筛选。
-- 选中会话后自动读取其修改记录，不需要额外确认加载。
-- 按 `,` 选择排序方式，按 `m` 切换行信息；列宽随可见内容自动调整。
-- 按 `c` 切换单块 diff 与连续时间线，`s` 返回会话选择。
-- 按 `v` 切换单栏与并排，`w` 切换自动换行，`t` 切换主题。
-- 按 `?` 查看操作，`q` 退出。
+```bash
+codex-changes
+```
 
-数据来自本机 Codex 的历史接口，不依赖 Git，也不恢复正在运行的会话。统计范围是**历史中已记录且执行成功的文件修改**；通过脚本等方式写入、但未留下修改记录的内容无法还原。增删行数是历次修改的累计值。
+Starting inside a project directory opens that project's session list directly; outside known projects it shows all projects. Explicit `--thread` and `--file` flags always take precedence.
 
-## 文档
+## Highlights
 
-- [使用说明](docs/usage.md)：完整操作、启动参数、偏好设置与统计范围。
-- [开发说明](docs/development.md)：构建、测试、协议边界和贡献方式。
+- **Works without Git**: aggregates completed file edits from Codex session history, even for deleted files, non-Git directories, or sessions started from `$HOME`, automatically folding in sub-agent edits with ownership checks.
+- **Yazi-style 6-level Miller columns**: drill down across `Project → Session → Directory → File → Edit → Hunk` (up to 3 visible columns) with adaptive column widths, per-level sorting (`,`), line metadata toggles (`m`), and scoped filtering (`/`).
+- **Readable terminal diffs**: full-width red/green line backgrounds, word-level emphasis on paired changes, syntax highlighting on added/context lines, CJK & grapheme-safe wrapping, and instant toggle between single-column, side-by-side (`v`), and continuous file timeline (`c`).
+- **Strict read-only protocol**: communicates exclusively through allowlisted `codex app-server` read methods (`initialize`, `thread/list`, `thread/read`, `thread/turns/list`). Never reads private SQLite/JSONL internals, never invokes models, never executes commands, and rejects unexpected server requests.
+- **Scriptable headless check**: run `codex-changes check --thread <id> [--file <path>]` to inspect file counts, edit counts, and warnings as JSON.
 
-## 许可证
+## Keybindings
 
-[MIT](LICENSE)。这是独立社区项目，与 OpenAI 无隶属关系。
+| Key | Action |
+| --- | --- |
+| `h` / `l`, `←` / `→`, `Enter`, `Esc` | Navigate back / enter level |
+| `j` / `k`, `↑` / `↓` | Move selection |
+| `J` / `K` | Scroll diff preview without switching focus |
+| `/` or `f` | Filter the active column (`Esc` clears) |
+| `,` / `m` | Open sort menu / line-info menu for the active column |
+| `c` | Toggle single-hunk view and continuous file timeline |
+| `v` / `w` / `t` | Toggle side-by-side / word wrap / theme (auto → dark → light) |
+| `[` / `]` | Jump to previous / next edit |
+| `s` / `y` | Switch session / copy full file path |
+| `?` / `q` | Toggle help / quit |
+
+## Scope & Boundaries
+
+Data comes strictly from completed Codex `fileChange` records returned by `app-server`. Edits written outside `fileChange` (for example via shell scripts or external tools) are not reconstructed. Line totals (`+` / `-`) represent cumulative edit lines across recorded turns rather than net diff against disk.
+
+## Documentation
+
+- [Chinese README (`README.zh-CN.md`)](README.zh-CN.md)
+- [Usage Guide (zh)](docs/usage.md) — full keymap, sorting/metadata menus, CLI flags, preference paths, and scope details
+- [Development Guide (zh)](docs/development.md) — module layout, protocol schema notes, diff rendering pipeline, and test suite
+
+## License
+
+[MIT](LICENSE). Independent community project, not affiliated with OpenAI.
